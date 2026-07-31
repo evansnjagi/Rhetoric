@@ -65,7 +65,7 @@ You have been selected to present your customer churn model to a panel of three 
 
 Your job is to write a short opening statement, maximum 5 sentences that establish your full ethos before even showing a single slide. 
 
-**The statement must include: **
+**The statement must include:**
 
 1. Competence - One sentense establishing expertise and what you are working on
 2. Character - One honest admission with a solution

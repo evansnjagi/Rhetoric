@@ -47,4 +47,4 @@ Show you genuinely care about your audience interests.
 First draft: "My goal today is to help us protect our customer base with the least amount of money, and achieve this years goal."
 
 ## Final Draft
-As a data scientist, with expertise in tree-based modelling, I trained a Gradient descent model, using the ten-year customer transaction data. While the model has $5\%$ margin of error, meaning it made $95$ out $100$ correct churn predictions, we are still retraining the model on new data to improve that figure. My goal today is to help us protect our customer base, using the least amount of money, and achieve this years target.
+As a data scientist, with expertise in tree-based modelling, I trained a Gradient descent model, using the ten-year customer transaction data. While the model has $5$% margin of error, meaning it made $95$ out $100$ correct churn predictions, we are still retraining the model on new data to improve that figure. My goal today is to help us protect our customer base, using the least amount of money, and achieve this years target.

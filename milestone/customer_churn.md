@@ -50,7 +50,7 @@ First draft: "My goal today is to help us protect our customer base with the lea
 As a data scientist, with expertise in tree-based modelling, I trained a Gradient descent model, using the ten-year customer transaction data. While the model has $5$% margin of error, meaning it made $95$ out $100$ correct churn predictions, we are still retraining the model on new data to improve that figure. My goal today is to help us protect our customer base, using the least amount of money, and achieve this years target.
 
 ### Corrections
-As a data scientist with expertise in tree-based models, I trained a gradient boosting model using the ten year customer transaction data. While the model has a $5$% margin of error, meaning the model made $95$ out of $100$ were correct churn predictions. My goal today is to help us protect our customer base using the most cost effective method, and achieve this year's target.
+As a data scientist with expertise in tree-based models, I trained a gradient boosting model using the ten year customer transaction data. While the model has a $5$% margin of error, meaning the model correctly identifies $95$ out of $100$  customer churns. My goal today is to help us protect our customer base using the most cost effective method, and achieve this year's target.
 
 ### What I did wrong
 - Added a comma between `scientist` and `with`. It not needed
